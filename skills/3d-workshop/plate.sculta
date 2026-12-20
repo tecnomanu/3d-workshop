@@ -1,0 +1,1 @@
+plate = box(40,20,4) | cut(cyl(3,10,segs=96))
